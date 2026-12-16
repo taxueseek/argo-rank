@@ -1,5 +1,13 @@
 # argo-rank
 
+<p align="center">
+  <strong>English</strong> ·
+  <a href="README.zh.md">中文</a> ·
+  <a href="README.ja.md">日本語</a> ·
+  <a href="README.ko.md">한국어</a> ·
+  <a href="README.es.md">Español</a>
+</p>
+
 Zero-dependency, pure Python standard-library information retrieval algorithms extracted from [Argo](https://github.com/taxueseek/argo).
 
 Extracted from `packages/argo-rank` in the Argo repository and published as a standalone library so the pure ranking, selection, and verification operators can be reused and tested without the full Argo search CLI.
